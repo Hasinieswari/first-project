@@ -1,0 +1,13 @@
+APEAPCET - 2025 Fee Payment Receipt
+
+AP EAPCET Hall Ticket No	550462010445
+Aadhar Number	902946727709
+Applicant Name	VEERABOINA HASINI SUBRAHMANYESWARI
+Gender	Female
+Caste Category	BC_B
+Mobile Number	9550766631
+Person with Benchmark Disability (PWD)	NO
+Amount (in Rs.)	1200.0
+Payment Ref No	CF080749A483B56
+Payment Date	08/07/2025
+HLC	JAWAHARLAL TECHNOLOGICAL UNIVERSITY, KAKINADA
